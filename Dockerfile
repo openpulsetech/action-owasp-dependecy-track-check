@@ -1,5 +1,5 @@
 # Container image that runs your code
-FROM ubuntu:focal
+FROM ubuntu:noble
 
 ENV DEBIAN_FRONTEND noninteractive
 
